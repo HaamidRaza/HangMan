@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script/word-list.js" defer></script>
+    <script src="./script/script.js" defer></script>
+</head>
+<body>
+    <div class="theme-select">
+    <label for="themes">Choose a theme:</label>
+    <select id="themes">
+        <option value="" disabled selected>Select Theme</option>
+        <option value="companies">Companies</option>
+        <option value="countries">Countries</option>
+        <option value="history">History</option>
+    </select>
+  <button id="start-game">Start Game</button>
+</div>
+    <div class="game-modal">
+        <div class="content">
+            <img src="images/lost.gif" alt="VICTORY">
+            <h4>You lose</h4>
+            <p>The Correct Word Was: <b>WOW</b>
+            </p>
+            <button class="play-again">Play Again</button>
+        </div>
+    </div>
+    <div class="container" style="display: none;">
+        <div class="hangman-box">
+            <img src="images/hangman-0.svg" alt="hangman-img">
+            <h1>HANGMAN GAME</h1>
+        </div>
+            <div class="game-box">
+                <ul class="word-display"></ul>
+                <h4 class="hint-text">
+                    Hint:
+                    <b></b>
+                </h4>
+                <h4 class="guesses-text">
+                    Incorrect Guesses:
+                    <b>0 / 6</b>
+                </h4>
+                <div class="keyboard">
+                </div>
+            </div>
+    </div>
+</body>
+</html>
